@@ -145,7 +145,7 @@ ul, ol { padding: 0; list-style: none; }
   gap: var(--space-6);
 }
 .masthead__side { display: flex; flex-direction: column; gap: var(--space-2); font-size: var(--text-xs); color: var(--muted); }
-.masthead__side--right { align-items: flex-end; text-align: right; }
+.masthead__side--right { align-items: flex-end; text-align: right; padding-inline-end: var(--space-1); }
 .masthead__badge {
   width: max-content;
   border: 1px solid var(--line-strong);
@@ -320,7 +320,7 @@ main { padding-bottom: var(--space-16); }
 .lead__body .meta { margin-top: var(--space-3); }
 
 .rail { border-top: 2px solid var(--ink); padding-top: var(--space-3); }
-.rail__head { display: flex; align-items: baseline; justify-content: space-between; gap: var(--space-3); margin-bottom: var(--space-2); }
+.rail__head { display: flex; align-items: baseline; justify-content: space-between; gap: var(--space-3); margin-bottom: var(--space-2); padding-inline-end: var(--space-1); }
 .rail__head h2 { font-family: var(--font-display); font-size: var(--text-lg); font-weight: 700; }
 .rail__head span { font-size: var(--text-xs); color: var(--muted); }
 .rail__list li + li { border-top: 1px solid var(--line); }
