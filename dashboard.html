@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>संपादकीय डैशबोर्ड — जनपथ</title>
+  <meta name="description" content="जनपथ का संपादकीय डैशबोर्ड: प्रकाशन, ट्रैफ़िक और टिप्पणियों का नमूना अवलोकन।">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="assets/dashboard.css">
+</head>
+<body>
+  <a class="skip-link" href="#overview">मुख्य सामग्री पर जाएँ</a>
+
+  <div class="dash">
+    <aside class="sidebar" aria-label="डैशबोर्ड नेविगेशन">
+      <div class="sidebar__brand">
+        <div class="name">जनपथ<span aria-hidden="true"></span></div>
+        <div class="sub">संपादकीय कंसोल</div>
+      </div>
+
+      <nav class="sidebar__group" aria-label="मुख्य">
+        <span class="sidebar__label">मुख्य</span>
+        <a class="sidebar__link" href="#overview" aria-current="page">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect></svg>
+          डैशबोर्ड
+        </a>
+        <a class="sidebar__link" href="#posts">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 4h14v16H5z"></path><path d="M8 8h8M8 12h8M8 16h5"></path></svg>
+          पोस्ट
+        </a>
+        <a class="sidebar__link" href="#comments">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"></path></svg>
+          टिप्पणियाँ
+        </a>
+      </nav>
+
+      <nav class="sidebar__group" aria-label="विश्लेषण">
+        <span class="sidebar__label">विश्लेषण</span>
+        <a class="sidebar__link" href="#traffic">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 19V9M10 19V5M16 19v-7M22 19H2"></path></svg>
+          ट्रैफ़िक
+        </a>
+        <a class="sidebar__link" href="#sections">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"></path></svg>
+          सेक्शन
+        </a>
+      </nav>
+
+      <div class="sidebar__foot">
+        <a href="index.html">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9"></path><path d="M18 14v6H4V6h6"></path></svg>
+          साइट देखें
+        </a>
+      </div>
+    </aside>
+
+    <div class="dash-main">
+      <header class="dash-header">
+        <div class="dash-header__title">
+          <h1>डैशबोर्ड</h1>
+          <span class="badge-demo">नमूना डेटा</span>
+        </div>
+        <div class="dash-header__tools">
+          <span class="dash-date">बुधवार, 16 दिसंबर 2026</span>
+          <form class="dash-search" role="search" action="#">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
+            <label class="sr-only" for="dashSearch">डैशबोर्ड में खोजें</label>
+            <input id="dashSearch" type="search" placeholder="खोजें">
+          </form>
+          <a class="btn btn--ghost" href="index.html">साइट देखें</a>
+          <span class="avatar" aria-label="संपादक प्रोफ़ाइल">अ</span>
+        </div>
+      </header>
+
+      <main class="dash-body" id="overview">
+        <section aria-labelledby="kpi-title">
+          <div class="section-head">
+            <h2 id="kpi-title">आज का अवलोकन</h2>
+            <p>पिछले 30 दिन · सभी स्रोत</p>
+          </div>
+          <div class="kpis">
+            <article class="kpi">
+              <p class="kpi__label">कुल पाठक</p>
+              <p class="kpi__value">1,24,860</p>
+              <div class="kpi__foot"><span class="delta delta--up">↑ 12.4%</span><span>पिछले माह से</span></div>
+            </article>
+            <article class="kpi">
+              <p class="kpi__label">औसत पढ़ने का समय</p>
+              <p class="kpi__value">3:42</p>
+              <div class="kpi__foot"><span class="delta delta--up">↑ 8.6%</span><span>पिछले माह से</span></div>
+            </article>
+            <article class="kpi">
+              <p class="kpi__label">प्रकाशित पोस्ट</p>
+              <p class="kpi__value">248</p>
+              <div class="kpi__foot"><span class="delta delta--flat">7 इस हफ़्ते</span><span>कुल सक्रिय</span></div>
+            </article>
+            <article class="kpi">
+              <p class="kpi__label">समीक्षा बाकी</p>
+              <p class="kpi__value">6</p>
+              <div class="kpi__foot"><span class="delta delta--down">↓ 3</span><span>कल से कम</span></div>
+            </article>
+          </div>
+        </section>
+
+        <div class="cols" id="traffic">
+          <section class="panel" aria-labelledby="chart-title">
+            <div class="panel__head">
+              <h2 id="chart-title">पाठक ट्रेंड</h2>
+              <span>पिछले 7 दिन · दिसंबर</span>
+            </div>
+            <div class="chart-wrap">
+              <svg viewBox="0 0 640 260" role="img" aria-labelledby="chartTitle chartDesc">
+                <title id="chartTitle">पिछले सात दिनों में दैनिक पाठक</title>
+                <desc id="chartDesc">10 से 16 दिसंबर तक पाठकों की संख्या लगभग 8 हज़ार से बढ़कर करीब 26 हज़ार तक गई, फिर 24 हज़ार पर आई।</desc>
+                <g stroke="rgba(25,23,19,0.12)" stroke-width="1">
+                  <line x1="46" y1="30" x2="620" y2="30"></line>
+                  <line x1="46" y1="85" x2="620" y2="85"></line>
+                  <line x1="46" y1="140" x2="620" y2="140"></line>
+                  <line x1="46" y1="195" x2="620" y2="195"></line>
+                  <line x1="46" y1="220" x2="620" y2="220"></line>
+                </g>
+                <g fill="#6d675c" font-family="Mukta, sans-serif" font-size="13">
+                  <text x="8" y="34">30k</text>
+                  <text x="8" y="89">20k</text>
+                  <text x="8" y="144">10k</text>
+                  <text x="8" y="224">0</text>
+                  <text x="54" y="246">10</text>
+                  <text x="139" y="246">11</text>
+                  <text x="224" y="246">12</text>
+                  <text x="309" y="246">13</text>
+                  <text x="394" y="246">14</text>
+                  <text x="479" y="246">15</text>
+                  <text x="564" y="246">16</text>
+                </g>
+                <path d="M64 165 L149 120 L234 133 L319 92 L404 108 L489 55 L574 72 L574 220 L64 220 Z" fill="rgba(163,32,32,0.10)"></path>
+                <line x1="46" y1="118" x2="620" y2="118" stroke="#b9b1a3" stroke-width="1.5" stroke-dasharray="5 5"></line>
+                <path d="M64 165 L149 120 L234 133 L319 92 L404 108 L489 55 L574 72" fill="none" stroke="#a32020" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"></path>
+                <g fill="#a32020">
+                  <circle cx="64" cy="165" r="3.5"></circle>
+                  <circle cx="149" cy="120" r="3.5"></circle>
+                  <circle cx="234" cy="133" r="3.5"></circle>
+                  <circle cx="319" cy="92" r="3.5"></circle>
+                  <circle cx="404" cy="108" r="3.5"></circle>
+                  <circle cx="489" cy="55" r="3.5"></circle>
+                  <circle cx="574" cy="72" r="3.5"></circle>
+                </g>
+              </svg>
+            </div>
+            <div class="chart-legend">
+              <span><i class="legend-dot"></i> दैनिक पाठक</span>
+              <span><i class="legend-dot legend-dot--muted"></i> साप्ताहिक औसत</span>
+            </div>
+          </section>
+
+          <section class="panel" aria-labelledby="queue-title">
+            <div class="panel__head">
+              <h2 id="queue-title">प्रकाशन कतार</h2>
+              <span>3 आइटम</span>
+            </div>
+            <div class="queue">
+              <article class="queue__item">
+                <div class="queue__top"><h3>शहरों में जलभराव पर विशेष रिपोर्ट</h3><span class="chip chip--review">समीक्षा</span></div>
+                <p class="queue__meta">संपादकीय · 20 मिनट पहले</p>
+              </article>
+              <article class="queue__item">
+                <div class="queue__top"><h3>सेमीकंडक्टर निवेश पर सुबह की ब्रीफ़</h3><span class="chip chip--scheduled">निर्धारित</span></div>
+                <p class="queue__meta">तकनीक · आज, शाम 6:00</p>
+              </article>
+              <article class="queue__item">
+                <div class="queue__top"><h3>क्रिकेट डेटा पर साप्ताहिक कॉलम</h3><span class="chip chip--draft">ड्राफ़्ट</span></div>
+                <p class="queue__meta">खेल · कल, सुबह 10:00</p>
+              </article>
+            </div>
+          </section>
+        </div>
+
+        <section class="panel panel--flush" id="posts" aria-labelledby="posts-title">
+          <div class="panel__head" style="padding: var(--space-5) var(--space-5) 0;">
+            <h2 id="posts-title">हाल के पोस्ट</h2>
+            <a href="index.html" style="font-size: var(--text-xs); color: var(--red); font-weight: 600;">सभी पोस्ट</a>
+          </div>
+          <div class="table-wrap" style="margin-top: var(--space-4);">
+            <table>
+              <caption class="sr-only">हाल में प्रकाशित और समीक्षा में मौजूद पोस्ट</caption>
+              <thead>
+                <tr>
+                  <th scope="col">शीर्षक</th>
+                  <th scope="col">सेक्शन</th>
+                  <th scope="col">स्थिति</th>
+                  <th scope="col">पाठक</th>
+                  <th scope="col">तारीख़</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="title-cell"><a href="article.html?id=parliament">मानसून सत्र से पहले सियासी समीकरण</a><div class="table-meta">अनन्या शर्मा</div></td>
+                  <td>राजनीति</td>
+                  <td class="status-cell"><span class="chip chip--published">प्रकाशित</span></td>
+                  <td class="num">28,410</td>
+                  <td class="table-meta">आज, 7:40</td>
+                </tr>
+                <tr>
+                  <td class="title-cell"><a href="article.html?id=semiconductor">सेमीकंडक्टर में आत्मनिर्भरता की लंबी राह</a><div class="table-meta">नेहा कुरैशी</div></td>
+                  <td>तकनीक</td>
+                  <td class="status-cell"><span class="chip chip--published">प्रकाशित</span></td>
+                  <td class="num">21,760</td>
+                  <td class="table-meta">आज, 6:55</td>
+                </tr>
+                <tr>
+                  <td class="title-cell"><a href="article.html?id=textile">छोटे कारोबार के लिए डिजिटल भुगतान</a><div class="table-meta">राहुल वर्मा</div></td>
+                  <td>अर्थ</td>
+                  <td class="status-cell"><span class="chip chip--published">प्रकाशित</span></td>
+                  <td class="num">18,290</td>
+                  <td class="table-meta">आज, 7:10</td>
+                </tr>
+                <tr>
+                  <td class="title-cell"><a href="article.html?id=cricket">रात के मुकाबले में युवा बल्लेबाज़ों ने बदला मिज़ाज</a><div class="table-meta">विक्रम सिंह</div></td>
+                  <td>खेल</td>
+                  <td class="status-cell"><span class="chip chip--published">प्रकाशित</span></td>
+                  <td class="num">16,420</td>
+                  <td class="table-meta">कल, 9:20</td>
+                </tr>
+                <tr>
+                  <td class="title-cell"><a href="article.html?id=heat">शहरों में बारिश के बाद जलभराव</a><div class="table-meta">संपादकीय डेस्क</div></td>
+                  <td>देश</td>
+                  <td class="status-cell"><span class="chip chip--review">समीक्षा</span></td>
+                  <td class="num">—</td>
+                  <td class="table-meta">20 मिनट पहले</td>
+                </tr>
+                <tr>
+                  <td class="title-cell"><a href="article.html?id=music">शास्त्रीय संगीत के नए श्रोता</a><div class="table-meta">मीरा जोशी</div></td>
+                  <td>संस्कृति</td>
+                  <td class="status-cell"><span class="chip chip--scheduled">निर्धारित</span></td>
+                  <td class="num">—</td>
+                  <td class="table-meta">आज, शाम 6:00</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <div class="cols">
+          <section class="panel" id="comments" aria-labelledby="comments-title">
+            <div class="panel__head">
+              <h2 id="comments-title">नई टिप्पणियाँ</h2>
+              <span>4 समीक्षा में</span>
+            </div>
+            <div class="comments">
+              <article class="comment">
+                <div class="comment__head"><span class="comment__name">सुनील कुमार</span><span class="comment__time">12 मिनट पहले</span></div>
+                <p>सेमीकंडक्टर पर लिखा गया हिस्सा बहुत साफ़ है। कौशल पर और खबरें चाहिए।</p>
+                <a class="comment__story" href="article.html?id=semiconductor">सेमीकंडक्टर में आत्मनिर्भरता →</a>
+              </article>
+              <article class="comment">
+                <div class="comment__head"><span class="comment__name">फ़रहा ख़ान</span><span class="comment__time">38 मिनट पहले</span></div>
+                <p>छोटे दुकानदारों की लागत का पहलू अक्सर छूट जाता है। अच्छा विश्लेषण।</p>
+                <a class="comment__story" href="article.html?id=textile">छोटे कारोबार और डिजिटल भुगतान →</a>
+              </article>
+              <article class="comment">
+                <div class="comment__head"><span class="comment__name">प्रीति राव</span><span class="comment__time">1 घंटा पहले</span></div>
+                <p>जलभराव पर स्थानीय आँकड़े भी जोड़े जाएँ तो और मदद मिलेगी।</p>
+                <a class="comment__story" href="article.html?id=heat">शहरों में जलभराव →</a>
+              </article>
+            </div>
+          </section>
+
+          <section class="panel" id="sections" aria-labelledby="sections-title">
+            <div class="panel__head">
+              <h2 id="sections-title">सेक्शन प्रदर्शन</h2>
+              <span>पाठक हिस्सा</span>
+            </div>
+            <div class="mini-stats">
+              <div class="mini-stat"><span class="mini-stat__label">राजनीति</span><span class="mini-stat__value">38%</span><div class="mini-stat__bar"><span style="width:38%"></span></div></div>
+              <div class="mini-stat"><span class="mini-stat__label">अर्थ</span><span class="mini-stat__value">27%</span><div class="mini-stat__bar"><span style="width:27%"></span></div></div>
+              <div class="mini-stat"><span class="mini-stat__label">तकनीक</span><span class="mini-stat__value">19%</span><div class="mini-stat__bar"><span style="width:19%"></span></div></div>
+              <div class="mini-stat"><span class="mini-stat__label">खेल</span><span class="mini-stat__value">9%</span><div class="mini-stat__bar"><span style="width:9%"></span></div></div>
+              <div class="mini-stat"><span class="mini-stat__label">संस्कृति</span><span class="mini-stat__value">7%</span><div class="mini-stat__bar"><span style="width:7%"></span></div></div>
+            </div>
+          </section>
+        </div>
+
+        <p style="font-size: var(--text-xs); color: var(--muted); max-width: 70ch;">यह डैशबोर्ड एक डेमो है। आँकड़े, पोस्ट की स्थिति और टिप्पणियाँ नमूना हैं; कोई वास्तविक प्रकाशन प्रणाली जुड़ी नहीं है।</p>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

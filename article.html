@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>खबर — जनपथ</title>
+  <meta name="description" content="जनपथ पर गहराई से रिपोर्टिंग और विश्लेषण।">
+  <meta property="og:title" content="खबर — जनपथ">
+  <meta property="og:description" content="राजनीति, अर्थ और संस्कृति की गहराई से पड़ताल।">
+  <meta property="og:type" content="article">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body class="article-page">
+  <a class="skip-link" href="#main">मुख्य सामग्री पर जाएँ</a>
+
+  <div class="topbar">
+    <div class="wrap topbar__inner">
+      <div class="topbar__group">
+        <span>बुधवार, 16 दिसंबर 2026</span>
+        <span>नई दिल्ली</span>
+        <span class="topbar__live"><span class="topbar__dot"></span> लाइव अपडेट</span>
+      </div>
+      <div class="topbar__group topbar__group--right">
+        <a href="dashboard.html">डैशबोर्ड</a>
+        <a href="index.html#subscribe">न्यूज़लेटर</a>
+        <a href="index.html">ई-पेपर</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="masthead">
+    <div class="wrap masthead__inner">
+      <div class="masthead__side">
+        <span class="masthead__badge">स्वतंत्र मीडिया</span>
+        <span>नई दिल्ली · हिंदी संस्करण</span>
+      </div>
+      <div class="brand">
+        <a href="index.html" aria-label="जनपथ होम">
+          <div class="brand__name">जनपथ<span class="dot" aria-hidden="true"></span></div>
+          <div class="brand__tagline">राजनीति, अर्थ और संस्कृति की स्वतंत्र पत्रकारिता</div>
+        </a>
+      </div>
+      <div class="masthead__side masthead__side--right">
+        <span class="masthead__badge">16 दिसंबर 2026</span>
+        <span class="masthead__stat">साप्ताहिक विश्लेषण</span>
+        <span>हर बुधवार, सुबह 8 बजे</span>
+      </div>
+    </div>
+  </header>
+
+  <nav class="nav" aria-label="मुख्य नेविगेशन">
+    <div class="wrap nav__inner">
+      <div class="nav__links" id="navLinks">
+        <a href="index.html">होम</a>
+        <a href="index.html#latest">देश</a>
+        <a href="index.html#economy">अर्थ</a>
+        <a href="index.html#tech">तकनीक</a>
+        <a href="index.html#sports">खेल</a>
+        <a href="index.html#culture">संस्कृति</a>
+        <a href="index.html#opinion">विचार</a>
+      </div>
+      <div class="nav__tools">
+        <form class="nav__search" role="search" action="index.html">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
+          <label class="sr-only" for="search">खबर खोजें</label>
+          <input id="search" type="search" placeholder="खबर खोजें">
+        </form>
+        <button class="icon-btn nav__menu" type="button" aria-label="मेन्यू खोलें" aria-expanded="false" aria-controls="navLinks">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main">
+    <div class="article-header wrap">
+      <nav class="breadcrumb" id="breadcrumb" aria-label="ब्रेडक्रम्ब">
+        <a href="index.html">होम</a><span>/</span><span>खबर</span>
+      </nav>
+      <span class="kicker" id="articleKicker">खबर</span>
+      <h1 id="articleTitle">खबर लोड हो रही है</h1>
+      <p class="article-header__dek" id="articleDek"></p>
+      <div class="article-byline">
+        <span class="avatar" id="authorAvatar" aria-hidden="true">ज</span>
+        <div>
+          <div class="article-byline__name" id="authorName">जनपथ डेस्क</div>
+          <p class="meta" id="articleMeta"></p>
+        </div>
+      </div>
+      <figure class="article-figure" id="articleFigure" hidden>
+        <img id="articleImage" alt="" width="1600" height="900">
+        <figcaption id="articleCaption"></figcaption>
+      </figure>
+    </div>
+
+    <div class="article-layout wrap">
+      <article class="prose" id="articleBody">
+        <noscript><p>इस खबर को पढ़ने के लिए जावास्क्रिप्ट चालू करें।</p></noscript>
+      </article>
+
+      <aside class="article-side" aria-labelledby="side-title">
+        <div class="article-side__box">
+          <h2 id="side-title">इस समय पढ़ें</h2>
+          <ol id="sideList"></ol>
+        </div>
+      </aside>
+    </div>
+
+    <section class="related wrap" aria-labelledby="related-title">
+      <h2 id="related-title">आगे पढ़ें</h2>
+      <div class="related__grid" id="relatedGrid"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <div class="brand__name">जनपथ<span class="dot" aria-hidden="true"></span></div>
+          <p class="footer__about">राजनीति, अर्थ, तकनीक और संस्कृति पर स्वतंत्र रिपोर्टिंग। तथ्य पहले, शोर बाद में।</p>
+        </div>
+        <div>
+          <h3>सेक्शन</h3>
+          <ul>
+            <li><a href="index.html#latest">देश</a></li>
+            <li><a href="index.html#economy">अर्थ</a></li>
+            <li><a href="index.html#tech">तकनीक</a></li>
+            <li><a href="index.html#sports">खेल</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>जनपथ</h3>
+          <ul>
+            <li><a href="index.html#latest">हमारे बारे में</a></li>
+            <li><a href="dashboard.html">डैशबोर्ड</a></li>
+            <li><a href="index.html#subscribe">न्यूज़लेटर</a></li>
+            <li><a href="index.html#latest">संपर्क</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>नीति</h3>
+          <ul>
+            <li><a href="index.html#latest">संपादकीय नीति</a></li>
+            <li><a href="index.html#latest">सुधार नीति</a></li>
+            <li><a href="index.html#latest">गोपनीयता</a></li>
+            <li><a href="index.html#latest">नियम और शर्तें</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2026 जनपथ मीडिया। सर्वाधिकार सुरक्षित।</span>
+        <span class="footer__demo">यह एक डेमो न्यूज़ वेबसाइट है। सभी खबरें, नाम और आँकड़े नमूना सामग्री हैं।</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/articles.js" defer></script>
+  <script src="assets/article.js" defer></script>
+  <script src="assets/site.js" defer></script>
+</body>
+</html>
