@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mdwokilmdwokil494-ui.github.io/janpath-news/sitemap.xml
