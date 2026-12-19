@@ -29,7 +29,7 @@
   <div class="topbar">
     <div class="wrap topbar__inner">
       <div class="topbar__group">
-        <span>बुधवार, 16 दिसंबर 2026</span>
+        <span data-today="long">शनिवार, 19 दिसंबर 2026</span>
         <span>नई दिल्ली</span>
         
       </div>
@@ -50,7 +50,7 @@
         </a>
       </div>
       <div class="masthead__side masthead__side--right">
-        <span class="masthead__badge">16 दिसंबर 2026</span>
+        <span class="masthead__badge" data-today="short">19 दिसंबर 2026</span>
         
       </div>
     </div>
@@ -111,5 +111,6 @@
     </div>
   </footer>
 
+<script>(function(){var d=new Date();document.querySelectorAll('[data-today]').forEach(function(el){try{var l=el.getAttribute('data-today')==='long';el.textContent=d.toLocaleDateString('hi-IN',l?{weekday:'long',day:'numeric',month:'long',year:'numeric',timeZone:'Asia/Kolkata'}:{day:'numeric',month:'long',year:'numeric',timeZone:'Asia/Kolkata'});}catch(e){}});})();</script>
   </body>
 </html>

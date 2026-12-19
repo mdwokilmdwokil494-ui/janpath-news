@@ -574,3 +574,4 @@ main { padding-bottom: var(--space-16); }
 .engage .row:last-child{margin-bottom:0}
 .engage a{display:inline-block;padding:9px 16px;border-radius:999px;color:#fff;text-decoration:none;font-size:15px;font-weight:600}
 .engage .yt{background:#cc0000}.engage .fb{background:#1565d8}.engage .ig{background:#a3166f}.engage .wa{background:#0b7a3b}
+.ac-info-item{display:flex;flex-direction:column;align-items:center;gap:4px}.ac-info-item a{white-space:nowrap}.ac-info-item a[href^=mailto]{white-space:normal;overflow-wrap:anywhere}.ac-label{margin-right:0}
