@@ -567,3 +567,10 @@ main { padding-bottom: var(--space-16); }
 .ac-btn.youtube{background:#cc0000}.ac-btn.facebook{background:#1565d8}
 .ac-btn.instagram{background:linear-gradient(45deg,#b8531a,#c4262f 50%,#a3166f)}
 .ac-links{margin:20px 0 0;font-size:15px}.ac-links a{color:#1d4ed8;text-decoration:underline}
+
+.engage{max-width:720px;margin:24px auto;padding:16px;border:1px solid #e5e7eb;border-radius:12px;background:#fff;color:#1f2937;font-family:system-ui,-apple-system,sans-serif;text-align:center}
+.engage h3{margin:0 0 10px;font-size:17px}
+.engage .row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:12px}
+.engage .row:last-child{margin-bottom:0}
+.engage a{display:inline-block;padding:9px 16px;border-radius:999px;color:#fff;text-decoration:none;font-size:15px;font-weight:600}
+.engage .yt{background:#cc0000}.engage .fb{background:#1565d8}.engage .ig{background:#a3166f}.engage .wa{background:#0b7a3b}
