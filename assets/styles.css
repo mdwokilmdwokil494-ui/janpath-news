@@ -566,3 +566,4 @@ main { padding-bottom: var(--space-16); }
 .ac-btn:hover{transform:translateY(-2px);opacity:.92}
 .ac-btn.youtube{background:#cc0000}.ac-btn.facebook{background:#1565d8}
 .ac-btn.instagram{background:linear-gradient(45deg,#b8531a,#c4262f 50%,#a3166f)}
+.ac-links{margin:20px 0 0;font-size:15px}.ac-links a{color:#1d4ed8;text-decoration:underline}
