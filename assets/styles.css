@@ -547,3 +547,22 @@ main { padding-bottom: var(--space-16); }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
 }
+
+/* About & Contact */
+.about-contact-wrapper{font-family:system-ui,-apple-system,sans-serif;max-width:720px;margin:32px auto;padding:0 16px}
+.ac-card{background:#fff;border:1px solid #e5e7eb;border-radius:16px;padding:28px 24px;box-shadow:0 4px 16px rgba(0,0,0,.06);text-align:center;color:#1f2937}
+.ac-header h2{margin:0;font-size:24px;color:#111827}
+.ac-divider{width:60px;height:4px;background:#1d4ed8;margin:10px auto 18px;border-radius:2px}
+.ac-description{font-size:16px;line-height:1.7;color:#374151;margin:0 0 24px}
+.ac-contact-box{background:#f9fafb;border:1px solid #e5e7eb;border-radius:12px;padding:18px;margin-bottom:24px}
+.ac-contact-box h3,.ac-socials h3{margin:0 0 14px;font-size:17px;color:#1f2937}
+.ac-info-list{display:flex;flex-direction:column;gap:10px}
+.ac-info-item{font-size:15px;color:#374151}
+.ac-label{font-weight:600;margin-right:6px}
+.ac-info-item a{color:#1d4ed8;text-decoration:none;word-break:break-all}
+.ac-info-item a:hover{text-decoration:underline}
+.ac-social-icons{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.ac-btn{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:999px;color:#fff;text-decoration:none;font-size:15px;font-weight:600;transition:transform .15s,opacity .15s}
+.ac-btn:hover{transform:translateY(-2px);opacity:.92}
+.ac-btn.youtube{background:#cc0000}.ac-btn.facebook{background:#1565d8}
+.ac-btn.instagram{background:linear-gradient(45deg,#b8531a,#c4262f 50%,#a3166f)}
