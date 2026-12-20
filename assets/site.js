@@ -6,14 +6,14 @@
     menuButton.addEventListener('click', function () {
       const isOpen = navLinks.classList.toggle('is-open');
       menuButton.setAttribute('aria-expanded', String(isOpen));
-      menuButton.setAttribute('aria-label', isOpen ? 'मेन्यू बंद करें' : 'मेन्यू खोलें');
+      menuButton.setAttribute('aria-label', isOpen ? 'Close menu' : 'Open menu');
     });
 
     navLinks.addEventListener('click', function (event) {
       if (event.target.closest('a')) {
         navLinks.classList.remove('is-open');
         menuButton.setAttribute('aria-expanded', 'false');
-        menuButton.setAttribute('aria-label', 'मेन्यू खोलें');
+        menuButton.setAttribute('aria-label', 'Open menu');
       }
     });
   }

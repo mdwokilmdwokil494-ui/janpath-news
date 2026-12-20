@@ -1,4 +1,4 @@
-# जनपथ
+# Janpath
 
-हिंदी समाचार वेबसाइट। `index.html` मुखपृष्ठ है और हर `news-*.html` एक लेख।
-लेख सार्वजनिक स्रोतों के आधार पर AI की मदद से तैयार होते हैं; स्रोत हर लेख के नीचे हैं।
+English news website. `index.html` is the homepage and each article is its own HTML page.
+Articles are prepared from public sources with AI assistance; sources are listed below each article.
