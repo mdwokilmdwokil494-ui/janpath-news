@@ -24,3 +24,5 @@
       var sc=document.createElement('script');sc.src='https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit';document.body.appendChild(sc);}
   });
 })();
+
+;(function(){var l=document.createElement('link');l.id='janpath-fonts';l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family=Mukta:wght@300;400;500;600;700&family=Noto+Serif+Devanagari:wght@400;500;600;700;800&display=swap';document.head.appendChild(l);})();
